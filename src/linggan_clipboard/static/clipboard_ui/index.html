@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>灵感剪藏</title>
+    <link rel="stylesheet" href="/app.css">
+  </head>
+  <body>
+    <div class="grain"></div>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Linggan Jianzang</p>
+          <h1>灵感剪藏</h1>
+          <p class="hero-copy">把每天复制过的链接、代码、命令和零散灵感，整理成一个可检索、可统计、可回看的工作台。</p>
+        </div>
+        <div class="hero-actions">
+          <label class="control">
+            <span>时间窗口</span>
+            <select id="daysSelect">
+              <option value="1">最近 1 天</option>
+              <option value="7" selected>最近 7 天</option>
+              <option value="30">最近 30 天</option>
+              <option value="365">最近 365 天</option>
+            </select>
+          </label>
+          <button id="refreshButton">刷新面板</button>
+        </div>
+      </section>
+
+      <section class="stats-grid" id="statsGrid"></section>
+
+      <section class="panel duo">
+        <div class="card">
+          <div class="section-head">
+            <h2>分类分布</h2>
+            <p>最近窗口内最常复制的内容类型</p>
+          </div>
+          <div id="categoryList" class="category-list"></div>
+        </div>
+        <div class="card">
+          <div class="section-head">
+            <h2>高频关键词</h2>
+            <p>从历史内容中提取的热门词和域名</p>
+          </div>
+          <div id="keywordCloud" class="keyword-cloud"></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="card">
+          <div class="section-head">
+            <h2>每日活跃趋势</h2>
+            <p>复制密度越高，柱体越高</p>
+          </div>
+          <div id="timeline" class="timeline"></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="card">
+          <div class="section-head">
+            <h2>最近历史</h2>
+            <p>按时间倒序展示最近捕获的内容</p>
+          </div>
+          <div id="historyList" class="history-list"></div>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
